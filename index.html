@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    
+    <title>Site-270426</title>
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            padding-left: 64px;
+            padding-right: 64px;
+        }
+        .wave {
+            position: absolute;
+            left: 0;
+            top: 0;
+            z-index: -1;
+            height: 200px;
+            width= 100%;
+            object-fit= cover;
+            }
+        }h1 {
+            margin-top: 140px;
+            color:#525252;
+        }
+
+        p {
+            color:#525252;
+        }
+        .wave {
+            position: absolute;
+            left: 0;
+            top: 0;
+            z-index: -1;
+            height: 200px;
+            width= 100%;
+            object-fit= cover;
+            }
+        a {
+            color:white;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .nav {
+            margin-top: 16px;
+        }
+        .social-icons {
+            position: absolute;
+            right: 64px;
+            top: 16px;
+        }
+        .social-icon{
+            height: 32px;
+        }
+        .portrait{
+            width= 100%; 
+        }
+        .contactbtn {
+            background-color: #c79832;
+            color: white;
+            padding: 12px 80px;
+            display: inline-block;
+            border-radius: 8px;
+            margin-top: 16px;
+            margin-bottom: 32px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .contactbtn:hover {
+            text-decoration: none;
+            background-color: #e0bf77b8;
+        }
+        .btn-icon {
+            height: 16px;
+            margin-right: 8px;
+        }
+        @media (min-width: 850px) {
+           h1 {
+            margin-top: 200px;;
+        } 
+        .desktop-left-right {
+            display: flex;
+        } 
+        .portrait{
+            width= 50%;
+            margin-top: 150px  
+        }
+        .wave {
+            height: 300px;
+            }              
+      }
+    </style>
+</head>
+<body>
+
+    <img class="wave" src="wave.svg" alt="">
+
+       <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="">Kontakt</a>
+        <a href="">Impressum</a>
+       </div>
+
+      <div class="social-icons">
+        <a href="https://www.instagram.com">
+        <img class="social-icon" src="envelope.svg" alt="">
+        </a>
+        <a href="https://www.youtube.com">
+        <img class="social-icon" src="youtube.svg" alt="">
+        </a>
+      </div>
+      <div class="desktop-left-right">
+        <div>
+          <h1>Hallo Norbert</h1>
+          <p>Diese Seite enthält etliche Wörter um einen zusammenhängenden Text zu bilden. 
+          Der Text ist etliche Wörter lang, um unterschiedliche Darstellungen 
+          auf verschiedenen Displaygrößen betrachten zu können.
+          Der Text soll sowohl auf einem großen Monitor, einem Tablet sowie einem Smartphone 
+          gut leserlich sein.
+          </p>
+
+          <a class="contactbtn" href="mailto: norbert.kovar@web.de?subject=Kontaktmail&body=Hallo Norbert,">
+          <img class="btn-icon"src="envelope.svg" alt="">
+          Contact</a>
+       </div>
+        <img class="portrait" src="solar1.jpg" alt="">
+    div>
+</body>
+</html>
